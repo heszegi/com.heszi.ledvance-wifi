@@ -1,6 +1,6 @@
 {
   "id": "device_refresh",
-  "title": { "en": "Device dp refresh" },
+  "title": { "en": "Device device data refresh" },
   "tokens": [
     {
       "name": "rawJSON",
@@ -14,7 +14,7 @@
       "type": "device",
       "name": "device",
       "filter": {
-        "driver_id": "bulb|panel|panel_rgb|tube_t8|bulb_g9|bulb_rgbw"
+        "driver_id": "bulb|bulb_g9|bulb_rgbw|outdoor_plug|panel|panel_rgb|power_strip|tube_t8"
       }
     }
   ]
