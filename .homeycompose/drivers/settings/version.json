@@ -1,0 +1,13 @@
+{
+    "id": "version",
+    "type": "dropdown",
+    "value": "default",
+    "label": { "en": "Protocol version" },
+    "hint": { "en": "Change only if the device does not respond. Default is 3.5 for Bulb G9, Bulb RGBW and Tube T8, and 3.3 for all other devices." },
+    "values": [
+        { "id": "default", "label": { "en": "Default" } },
+        { "id": "3.3", "label": { "en": "3.3" } },
+        { "id": "3.4", "label": { "en": "3.4" } },
+        { "id": "3.5", "label": { "en": "3.5" } }
+    ]
+}
