@@ -10,5 +10,8 @@
     },
     {
         "$extends": "key"
+    },
+    {
+        "$extends": "version"
     }
 ]
