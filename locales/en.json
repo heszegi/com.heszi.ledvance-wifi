@@ -1,15 +1,17 @@
 {
     "pair": {
         "choose_pairing": {
-            "title": "Select adding method",
-            "legend": "Your method of adding devices:",
-            "AUTO": "Search automatically the IP and MAC address of your devices",
-            "MANUAL": "Setup devices manually by entering their IP and MAC address",
+            "title": "Before you start",
+            "header": "<p>Make sure your device is already added to the official <a href='https://www.ledvance.com/en-int/home-lighting/services/united-app' target='_blank'>LEDVANCE SMART+</a> app.</p><p>Open your device details and copy these credentials:</p><ul class='homey-list'><li>MAC Address</li><li>Virtual ID</li><li>Local Key</li></ul><h1 class='homey-subtitle'>Choose a pairing method:</h1><p><b>Auto Discovery:</b> Homey automatically searches your local network for the device. No IP address needed.</p><p><b>Manual Setup:</b> Enter the device's local IP address manually. You can find it in your router using the MAC Address. Do not use your public IP address.</p>",
+            "legend": "Method:",
+            "AUTO": "Auto Discovery",
+            "MANUAL": "Manual Setup",
             "next": "Next"
         },
         "setup_device": {
-            "title": "Setup selected device",
-            "legend": "Add your device required information:",
+            "title": "Enter your device credentials",
+            "header": "<p>Enter the information copied from the <a href='https://www.ledvance.com/en-int/home-lighting/services/united-app' target='_blank'>LEDVANCE SMART+</a> app.</p><p>⚠️ <b>IP Address:</b> Enter the device's local IP address assigned by your router. Do not enter your public IP address.</p>",
+            "legend": "Credentials:",
             "next": "Add device",
             "already_added_device": "Device with MAC address: [__mac__] already paired with Homey!"
         }

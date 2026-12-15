@@ -1,23 +1,5 @@
-The missing app for Homey to control Ledvance SMART+ Wifi lights and devices
+Bring your Ledvance SMART+ WiFi lights and devices to Homey!
 
-1. You must have a Homey Pro
+SMART+ Wifi is a community-developed app that lets you connect and control your compatible Ledvance SMART+ WiFi devices directly from Homey Pro. Integrate your lights and devices into your smart home, create automations, and enjoy seamless control alongside your other Homey devices.
 
-2. Install the SMART+ Wifi app
-
-3. Add your device to the official Ledvance mobile app: SMART+ (https://www.ledvance.com/en-int/home-lighting/services/united-app).  
-
-4. Open the device details and note the following information: "MAC Address", "Virtual ID", and "Local Key".  
-
-5. In Homey, click "New Device" and select the "SMART+ WiFi" app.  
-
-6. Choose your light type.  
-
-7. Select a pairing method:  
-   👍 "Auto Discovery": Homey may not always find devices based on their MAC address, but try...
-   🫵 "Manual": in this case, you must provide the device's local network IP address
-       - The official app usually shows your public IP, which is different  
-       - Use your router to find the → Local IP ← based on the device’s MAC address
-
-8. Fill in the required information and add the device.  
-
-9. Enjoy! 🙂
+Note: The official LEDVANCE SMART+ mobile app is required to set up and pair your devices with Homey.
