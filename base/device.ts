@@ -28,6 +28,11 @@ export class BaseDevice extends Homey.Device {
 
   protected tuyaProtocolVersion = TuyaProtocolVersion.V3_3;
 
+  getProtocolVersion() {
+    const { version } = this.settings;
+    return version && version !== 'default' ? version : this.tuyaProtocolVersion;
+  }
+
   deleteDevice() {
     this.log('Remove TuyaDevice');
     if (this.device && this.device.isConnected()) {
@@ -45,7 +50,7 @@ export class BaseDevice extends Homey.Device {
       try {
         this.device = new TuyaDevice({
           ...this.settings,
-          version: this.tuyaProtocolVersion,
+          version: this.getProtocolVersion(),
         } as TuyaDeviceOptions);
       } catch (error) {
         await this.setUnavailable(this.homey.__('error.device.create_device', { error }));
